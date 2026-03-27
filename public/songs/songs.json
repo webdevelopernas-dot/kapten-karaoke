@@ -1,0 +1,14 @@
+[
+  {
+    "id": "1",
+    "title": "Sample Karaoke Song",
+    "artist": "Demo Artist",
+    "cover": "/images/cover1.jpg",
+    "vocalSrc": "/songs/song-vocal.mp3",
+    "instrumentalSrc": "/songs/song-instrumental.mp3",
+    "lrcSrc": "/lyrics/song.lrc",
+    "duration": 180,
+    "genre": "Pop",
+    "language": "English"
+  }
+]
